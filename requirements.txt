@@ -1,0 +1,5 @@
+pymongo==4.20.3
+numpy
+pandas
+matplotlib
+psutil
